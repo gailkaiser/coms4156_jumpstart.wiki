@@ -1,5 +1,3 @@
-## About ImHere
-
 ImHere is an attendance-taking application that was created in Prof. Kaiser's 4156 class (Fall 2016). The application prepared for you is a stripped-down, simplistic version of ImHere. Below, we discuss the structure and usage of the modified ImHere.
 
 ## Structure
