@@ -1,6 +1,6 @@
-ImHere is an attendance-taking application that was created in Prof. Kaiser's 4156 class (Fall 2016). The application prepared for you is a stripped-down, simplistic version of ImHere. Below, we discuss the structure and usage of the modified ImHere.
+ImHere is an attendance-taking application that was created in Prof. Kaiser's 4156 class (Fall 2016). The application prepared for you is a stripped-down, simplistic version of ImHere. Below, we discuss the interface and structure of the modified ImHere.
 
-## Structure
+## Interface
 
 The central idea behind ImHere is that teacher and student interfaces are kept separate and are independent of each other. On both the student and teacher main pages, there is a link to switch to the other account type. If that account has not yet been created, the user will be redirected to the registration page.
 
@@ -23,3 +23,12 @@ A student account is required to sign into classes. Each student account has a u
 A student's home page lists all the classes that that student is registered in. To be added into a class, a teacher must supply the uni of the student into their class. Students are unable to add themselves to classes.
 
 When a class has no sign-in window available, the student will not be able to do anything on their homepage. When a sign-in window is available, the student must enter the correct code into the sign-in box and then hit 'submit'. The form is protected against multiple sign-ins/refreshes/bad behavior.
+
+
+## Structure
+
+ImHere uses the [Flask python microframework](http://flask.pocoo.org/) which is based on [Werkzeug](http://werkzeug.pocoo.org/) and [Jinja2](http://jinja.pocoo.org/docs/2.9/).
+
+Google's oauth2 sign-in uses a 'client secrets' json file to authorize access to Google's API. A Google account must be setup for authorization (this should be done with the devops account). A guide to setting up the oauth2 can be found [here](https://github.com/keirl/coms4156_jumpstart/wiki/google-oauth2).
+
+Persistent data, such as user account, classes, attendance records/sessions, etc. are stored in the Google datastore. ImHere makes calls to the datastore via the 'models' module. Results are parsed in the app-route functions in imhere.py, and thrown to respective html templates where they are parsed with Jinja2.
