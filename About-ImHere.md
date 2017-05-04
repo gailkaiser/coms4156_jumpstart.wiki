@@ -31,4 +31,4 @@ ImHere uses the [Flask python microframework](http://flask.pocoo.org/) which is 
 
 Google's oauth2 sign-in uses a 'client secrets' json file to authorize access to Google's API. A Google account must be setup for authorization (this should be done with the devops account). A guide to setting up the oauth2 can be found [here](https://github.com/keirl/coms4156_jumpstart/wiki/google-oauth2).
 
-Persistent data, such as user account, classes, attendance records/sessions, etc. are stored in the Google datastore. ImHere makes calls to the datastore via the 'models' module. Results are parsed in the app-route functions in imhere.py, and thrown to respective html templates where they are parsed with Jinja2.
+Persistent data, such as user account, classes, attendance records/sessions, etc. are stored in the Google datastore. ImHere makes calls to the datastore via the 'models' module. Results are parsed in the app-route functions in imhere.py, and thrown to respective html templates where they are formatted with Jinja2.
