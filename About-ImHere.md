@@ -1,5 +1,7 @@
 ImHere is an attendance-taking application that was created in Prof. Kaiser's 4156 class (Fall 2016). The application prepared for you is a stripped-down, simplistic version of ImHere. Below, we discuss the interface and structure of the modified ImHere.
 
+ImHere was designed to be used in a classroom setting. As such, we categorize our users as either teachers or students. Teachers own a list of classes in which students may be enrolled. Teachers initialize the sign-in process, which students must then take part in, and then teachers terminate that process. Each of the steps of the application are discussed below in more detail.
+
 ## Interface
 
 The central idea behind ImHere is that teacher and student interfaces are kept separate and are independent of each other. On both the student and teacher main pages, there is a link to switch to the other account type. If that account has not yet been created, the user will be redirected to the registration page.
