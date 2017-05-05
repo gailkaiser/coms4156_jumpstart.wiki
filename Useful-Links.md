@@ -1,6 +1,7 @@
 ## An index of useful links for this project
 
 [coms4156_jumpstart wiki](https://github.com/keirl/coms4156_jumpstart/wiki/)
+[coms4156_jumpstart project setup](https://github.com/keirl/coms4156_jumpstart/README.md)
 
 - [Using Python](https://learn.adicu.com/python/)
 - [Using Git](https://rogerdudler.github.io/git-guide/)
