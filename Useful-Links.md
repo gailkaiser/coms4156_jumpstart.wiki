@@ -4,6 +4,6 @@
 
 - [Using Python](https://learn.adicu.com/python/)
 - [Using Git](https://rogerdudler.github.io/git-guide/)
-- [Using Flask](https://www.tutorialspoint.com/flask/)
+- [Learning Flask](https://www.tutorialspoint.com/flask/)
 - [Connecting and Using the Google Datastore](https://cloud.google.com/datastore/docs/)
 - [Authorizing your Application to use Google's APIs](https://github.com/keirl/coms4156_jumpstart/wiki/Google-Oauth2)
