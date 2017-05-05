@@ -18,11 +18,11 @@ This guide details how to retrieve a client_secrets.json file which will inform 
 5. Now navigate to 'Credentials'. Under 'create credentials', select 'OAuth client ID'.
 6. Select 'Web application' for application type. Fill in the following fields and create.
 
-name: "name of your application"
-authorized javascript origins: "leave blank"
-authorized redirect URIs: http://localhost:4156/oauth/callback
+- name: "name of your application"
+- authorized javascript origins: "leave blank"
+- authorized redirect URIs: http://localhost:4156/oauth/callback
 
-7.Click OK on the following OAuth client popup.
+7. Click OK on the following OAuth client popup.
 8. Click on the name of the client ID that you just created to be redirected to the page you were just at.
 9. At the very top, click on 'Download JSON' to download a json file which contains your client's secrets. You can rename this file if you like.
 10. This json file must be referenced in your application to authorize the Google API through your devops account.
