@@ -8,12 +8,12 @@ This guide details how to retrieve a client_secrets.json file which will inform 
 3. Fill in the respective fields and then click on 'create'.
 4. After your project has been created, navigate to the 'Oauth consent screen'. Fill in the following fields and submit.
 
-email address: your account's email address
-product name shown to users: whatever you want to call your ImHere implementation
-homepage URL: optional
-product logo URL: optional
-privacy policy URL: optional
-terms of service URL: optional
+- email address: "your account's email address"
+- product name shown to users: "whatever you want to call your ImHere implementation"
+- homepage URL: "optional"
+- product logo URL: "optional"
+- privacy policy URL: "optional"
+- terms of service URL: "optional"
 
 5. Now navigate to 'Credentials'. Under 'create credentials', select 'OAuth client ID'.
 6. Select 'Web application' for application type. Fill in the following fields and create.
