@@ -11,11 +11,12 @@ There are some side benefits as well, namely, you can destroy and rebuild the VM
 2. Download the desktop version of [Ubuntu 16.04](http://releases.ubuntu.com/16.04/).  Alternatively, you can choose Xubuntu, which has a different lighter-weight interface, from [Xubuntu](https://xubuntu.org/getxubuntu/).  Xubuntu is full compatible with Ubuntu 16.04.
 3. Run VirtualBox and create a New Machine.  Give the machine a name (e.g. 4156), select Linux.  Select how much memory (generally half your machines memory is a good choice) and create a virtual disk image (recommend dynamically allocated with 20 GB maximum). Eventually, you will be asked for a .iso and point it to the Ubuntu image you just downloaded.
 4. Setup your VirtualBox (Number of CPUs, video memory, acceleration).  I just choose the things that seem the best and let it complain if the settings are bad.
-5. Once you are in Ubuntu, you want to update it, `sudo apt update && apt upgrade`.
+5. Once you are in Ubuntu, you want to update it, `sudo apt update && sudo apt upgrade`.
 6. Install VirtualBox additions.  (Ubuntu 14.04 has a VirtualBox additions built in; however it is often out of date.)  Mount .iso in virtualbox under Devices.  Run additions from the .iso.
   - Run VirtualBox additions
   - Shared clipboard
 
+Another guide at [NIH](https://linus.nci.nih.gov/bdge/installUbuntu.html)
 
 #### Install Local Files (Ubuntu Commands)
 Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/sdk/docs/#deb)
