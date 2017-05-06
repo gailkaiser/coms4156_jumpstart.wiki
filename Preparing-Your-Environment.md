@@ -10,9 +10,9 @@ There are some side benefits as well, namely, you can destroy and rebuild the VM
 3. Run VirtualBox and create a New Machine.  Give the machine a name (e.g. 4156), select Linux.  Select how much memory (generally half your machines memory is a good choice) and create a virtual disk image (recommend dynamically allocated with 20 GB maximum). Eventually, you will be asked for a .iso and point it to the Ubuntu image you just downloaded.
 4. Setup your VirtualBox (Number of CPUs, video memory, acceleration).  I just choose the things that seem the best and let it complain if the settings are bad.
 5. Once you are in Ubuntu, you want to update it, `sudo apt update && sudo apt upgrade`.
-6. Install VirtualBox additions.  (Ubuntu 14.04 has a VirtualBox additions built in; however it is often out of date.)  Mount .iso in virtualbox under Devices.  Run additions from the .iso.
-  - Run VirtualBox additions
-  - Shared clipboard
+6. Install VirtualBox additions and turn on Shared Clipboard (`Devices > Shared Clipboard > Bidirectional`).  Verify you copy and paste from the host to the virtual machine.  You'll need to reboot to get additions to run correctly.
+
+    sudo apt install virtualbox-guest-dkms
 
 Another guide at [NIH](https://linus.nci.nih.gov/bdge/installUbuntu.html)
 
