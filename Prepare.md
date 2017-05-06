@@ -17,7 +17,7 @@ There are some side benefits as well, namely, you can destroy and rebuild the VM
   - Shared clipboard
 
 
-#### Install Local Files (Ubuntu 14.04 Commands)
+#### Install Local Files (Ubuntu Commands)
 Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/sdk/docs/#deb)
 
     sudo apt-get install git python-pip ruby ruby-dev
