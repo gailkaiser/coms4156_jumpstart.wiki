@@ -1,4 +1,4 @@
-Install Git, Google Cloud SDK, Python 2.7, Pip, Ruby, Ruby libraries, Virtualenv (optional)
+Install Git, Google Cloud SDK, Python 2.7, Pip, Ruby, Ruby libraries, Virtualenv (optional), Curl
 
 #### Install virtual machine (Optional)
 We recommend installing Linux (Ubuntu) and using it for local development.  The principal motivation is to ensure library and application compatibility with your continuous integration and deployment (Travis and Google App Engine) chain.  Travis runs Ubuntu 14.04.  If you have to do something special in your environment, then you will need to do it on deployment.  We especially recommend this if your team has a mixture of Macs and Windows or just Windows machines.  Diligent use of `virtualenv` can overcome library issues on Macs and Linux machines.
@@ -19,7 +19,7 @@ Another guide at [NIH](https://linus.nci.nih.gov/bdge/installUbuntu.html)
 #### Install Local Files (Ubuntu Commands)
 Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/sdk/docs/#deb)
 
-    sudo apt-get install git python-pip ruby ruby-dev
+    sudo apt-get install git python-pip ruby ruby-dev curl
     sudo pip install virtualenv
     # The following is to install Google SDK    
     export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
