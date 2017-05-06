@@ -3,16 +3,16 @@ Install Git, Google Cloud SDK, Python 2.7, Pip, Virtualenv (optional)
 
 
 #### Install virtual machine (Optional)
-We recommend installing Linux (Ubuntu 14.04) and using it for local development.  The principal motivation is to ensure library and application compatibility with your continuous integration and deployment (Travis and Google App Engine) chain.  If you have to do something special in your environment, then you will need to do it on deployment.  We especially recommend this if your team has a mixture of Macs and Windows or just Windows machines.  Diligent use of `virtualenv` can overcome library issues on Macs and Linux machines.
+We recommend installing Linux (Ubuntu) and using it for local development.  The principal motivation is to ensure library and application compatibility with your continuous integration and deployment (Travis and Google App Engine) chain.  Travis runs Ubuntu 14.04.  If you have to do something special in your environment, then you will need to do it on deployment.  We especially recommend this if your team has a mixture of Macs and Windows or just Windows machines.  Diligent use of `virtualenv` can overcome library issues on Macs and Linux machines.
 
 There are some side benefits as well, namely, you can destroy and rebuild the VM without affecting the rest of your computer.  One of the authors has still not removed all unnecessary libraries and tools.
 
 1. Download and install VirtualBox, [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads).
-2. Download the desktop version of [Ubuntu 14.04](http://releases.ubuntu.com/14.04/).
-3. Run VirtualBox and create a New Machine.  Give the machine a name (e.g. 4156), select Linux.  Select how much memory (generally half your machines memory is a good choice) and create a virtual disk image (recommend dynamically allocated with 20 GB maximum). Eventually, you will be asked for a .iso and point it to the Ubunut 14.04 image you just downloaded.
+2. Download the desktop version of [Ubuntu 16.04](http://releases.ubuntu.com/16.04/).  Alternatively, you can choose Xubuntu, which has a different lighter-weight interface, from [Xubuntu](https://xubuntu.org/getxubuntu/).  Xubuntu is full compatible with Ubuntu 16.04.
+3. Run VirtualBox and create a New Machine.  Give the machine a name (e.g. 4156), select Linux.  Select how much memory (generally half your machines memory is a good choice) and create a virtual disk image (recommend dynamically allocated with 20 GB maximum). Eventually, you will be asked for a .iso and point it to the Ubuntu image you just downloaded.
 4. Setup your VirtualBox (Number of CPUs, video memory, acceleration).  I just choose the things that seem the best and let it complain if the settings are bad.
-5. Once you are in Ubuntu, you want to update it, `sudo apt update && apt upgrade`.  It might ask if you want to move up to 16.04, but that is not really necessary.
-6. Install VirtualBox additions.  (Ubuntu 14.04 has a VirtualBox additions built in; however it is often out of date.)  Mount .iso in virtualbox under Devices.
+5. Once you are in Ubuntu, you want to update it, `sudo apt update && apt upgrade`.
+6. Install VirtualBox additions.  (Ubuntu 14.04 has a VirtualBox additions built in; however it is often out of date.)  Mount .iso in virtualbox under Devices.  Run additions from the .iso.
   - Run VirtualBox additions
   - Shared clipboard
 
