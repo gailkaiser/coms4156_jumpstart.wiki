@@ -1,0 +1,59 @@
+#### Setup GitHub.com Account
+Create a GitHub [account](https://github.com/).
+
+Create and install [SSH](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) keys.
+
+Create and install [GPG keys](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
+
+#### Fork coms4156_jumpstart Repository
+Go to [coms4156_jumpstart](https://github.com/keirl/coms4156_jumpstart) and click the Fork button in the upper right hand side.
+
+Clone the repository to your local machine.  `git clone git@github.com:keirl/coms4156_jumpstart.git`
+
+#### Creating a virtualenv (optional, but recommended)
+Before running or deploying this application, install `virtualenv`.  The step is optional but it helps manage your python dependencies.  If you installed a Virtual Machine dedicated to COMS 4156, so do not need to use virtualenv; however, if you are running natively, then we recommend it and so do [others](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/).  More information is [here](https://virtualenv.pypa.io/en/stable/installation/)
+
+	cd ~/coms4156_jumpstart/
+    virtualenv env
+    source env/bin/activate
+
+> You might be thinking why should I use virtualenv?  Then you did not read the links above.  In short, virtualenv isolates the libraries used in this project from other projects.  This ensures that external package changes do not impact your development or project because you are only using a specific version (defined in `requirements.txt`).  If you have more than one project ongoing, it makes it so that changes to one do not break others.  Why should you do it for this project on a fresh VM dedicated to one project?  That is less compelling, but it is something that everyone working in Python, so we'll just say professional development.
+
+If everything worked you will see `(env)` before your command prompt, e.g. `(env) user@vm4156:~/coms4156_jumpstart`.
+
+Everytime you want to work on your Flask application, you will need to run `source env/bin/activate`.  When you done working on the app you run `deactivate`.
+
+#### Python Dependencies
+Before running or deploying this application, install the dependencies using [pip](http://pip.readthedocs.io/en/stable/):
+ 
+    pip install -r requirements.txt
+
+Check that Flask is listed
+    
+    pip list
+
+    appdirs (1.4.3)
+    click (6.7)
+    Flask (0.12.1)
+    itsdangerous (0.24)
+    Jinja2 (2.9.6)
+    MarkupSafe (1.0)
+    packaging (16.8)
+    pip (9.0.1)
+    pyparsing (2.2.0)
+    setuptools (35.0.2)
+    six (1.10.0)
+    Werkzeug (0.12.1)
+    wheel (0.29.0)
+
+You should also update the requirements.txt file, `pip freeze > requirements.txt`.  One of the key benefits of using virtualenv is that only the libraries being used in the project 
+
+#### Test the local environment
+Run the Flask application 
+    
+    export FLASK_APP=main.py
+    flask run
+
+Navigate to the local web site at [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
+
+Congratulations! You have a webapp up and running.
