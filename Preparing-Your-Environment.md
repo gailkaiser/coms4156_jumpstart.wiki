@@ -20,6 +20,7 @@ Another guide at [NIH](https://linus.nci.nih.gov/bdge/installUbuntu.html)
 Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/sdk/docs/#deb)
 
     sudo apt-get install git python-pip ruby ruby-dev curl
+    sudo -H pip install --upgrade pip
     sudo -H pip install virtualenv
     # The following is to install Google SDK    
     export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
