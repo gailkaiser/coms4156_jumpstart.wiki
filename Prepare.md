@@ -1,5 +1,5 @@
 ## Prepare Your Environment
-Install Git, Google Cloud SDK, Python 2.7, Pip, Virtualenv (optional)
+Install Git, Google Cloud SDK, Python 2.7, Pip, Ruby, Ruby libraries, Virtualenv (optional)
 
 
 #### Install virtual machine (Optional)
