@@ -17,6 +17,17 @@ Google will have you sign into your Google account.  Use the one that you signed
 
 We've setup the configuration files: `app.yaml` and `appengine_config.py`.  If you do more advanced functionality, you may need to change `app.yaml` and Google's docs are good at describing the various settings.  `appengine_config.py` just tells App Engine where to look for libraries.  Speaking of which...
 
+#### Add other users to the project (Optional)
+**TODO**
+
+#### Configure ImHere for your project
+models/model.py
+config.py
+
+#### Download your certificates
+**Move Oauth Here?**
+**Download cred.json**
+
 #### Deploy the Application
 You'll need to install the libraries again to put them in the right place for App Engine (`lib/`).  `env/lib` has these files plus many more.  This will only need to be run initially and then whenever a new module is added.
 
@@ -32,5 +43,3 @@ Verify that it is deployed by
 
 We strongly recommend that you browse the App Engine docs to get a feel for what is happening under the hood.
 
-#### Add other users to the project
-**TODO**
