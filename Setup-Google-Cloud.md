@@ -1,4 +1,4 @@
-#### Setup Google Cloud Account
+#### Setup Google Cloud Account (Only one per group)
 Create a Google Cloud account using your Columbia account at [https://cloud.google.com/](https://cloud.google.com/)
 > Author's note: Easier to get academic credits, etc. if linked to you columbia.edu account.
 
@@ -31,3 +31,6 @@ Verify that it is deployed by
     gcloud app browse
 
 We strongly recommend that you browse the App Engine docs to get a feel for what is happening under the hood.
+
+#### Add other users to the project
+**TODO**
