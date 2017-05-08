@@ -8,7 +8,6 @@ Welcome to the coms4156_jumpstart wiki!
 ### Configure Cloud Services
 - [Setup Google Cloud](wiki/Setup-Google-Cloud)
 - [Setup Travis](wiki/Setup-Travis)
-- [Setting up Google's Oauth2](wiki/Google-Oauth2)
 - [Connect Travis and Google Cloud](wiki/Connect-Travis-and-Google-Cloud)
 - [Test the Application](wiki/Test-the-Application)
 ### Next Steps
