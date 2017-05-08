@@ -9,7 +9,7 @@ There are some side benefits as well, namely, you can destroy and rebuild the VM
 2. Download the desktop version of [Ubuntu 16.04](http://releases.ubuntu.com/16.04/).  Alternatively, you can choose Xubuntu, which has a different lighter-weight interface, from [Xubuntu 16.04](http://mirror.us.leaseweb.net/ubuntu-cdimage/xubuntu/releases/16.04/release/xubuntu-16.04.2-desktop-amd64.iso).  If you have a 32-bit machine use this link: [http://mirror.us.leaseweb.net/ubuntu-cdimage/xubuntu/releases/16.04/release/xubuntu-16.04.2-desktop-i386.iso](http://mirror.us.leaseweb.net/ubuntu-cdimage/xubuntu/releases/16.04/release/xubuntu-16.04.2-desktop-i386.iso)  Xubuntu is full compatible with Ubuntu 16.04.
 3. Run VirtualBox and create a New Machine.  Give the machine a name (e.g. 4156), select Linux.  Select how much memory (generally half your machines memory is a good choice) and create a virtual disk image (recommend dynamically allocated with 20 GB maximum). 
 4. Setup your VirtualBox (Number of CPUs, video memory, acceleration).  I just choose the things that seem the best and let it complain if the settings are bad.
-5. Eventually, you will be asked for a .iso and point it to the Ubuntu image you just downloaded.
+5. Start the virtual machine, you will be asked for a .iso and point it to the Ubuntu image you just downloaded.
 6. Once you are in Ubuntu, you want to update it, `sudo apt update && sudo apt upgrade`.
 7. Install VirtualBox additions and turn on Shared Clipboard (`Devices > Shared Clipboard > Bidirectional`).  Verify you copy and paste from the host to the virtual machine.  You'll need to reboot to get additions to run correctly.
 
