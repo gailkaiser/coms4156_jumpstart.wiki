@@ -7,35 +7,36 @@ Create and install SSH keys on your machine using this [guide.](https://help.git
 Install SSH keys on GitHub using this [guide.](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/#platform-linux)
 
 #### Fork coms4156_jumpstart Repository (Only the Devops person)
-Go to [coms4156_jumpstart](https://github.com/keirl/coms4156_jumpstart) and click the Fork button in the upper right hand side.
-
-Clone the repository to your local machine.
-
-    git clone git@github.com:*your_account*/coms4156_jumpstart.git
+Go to [coms4156_jumpstart](https://github.com/gailkaiser/coms4156_jumpstart) and click the Fork button in the upper right hand side.
 
 #### Add collaborators to GitHub (Only the Devops person)
-
 Add your teammates to your GitHub account.  Directions are available at [GitHub.com](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/).  In short, from the repo home page, go to "Settings", then "Collaborators" add their accounts.
 
+#### Clone coms4156_jumpstart Repository (Everyone)
+
+Clone the repository to your local machine, using the proper account.
+
+    git clone git@github.com:*your_account*/coms4156_jumpstart.git
+    cd coms4156_jumpstart
+
 #### Verify GitHub is configured correctly (Everyone)
-Make a change.  Edit `README.md` to include your name and team name.
-
-    git add README.md
-    git commit -m "Added my name to the README file."
-    git push
-
 If you have never run the `git push` on this (virtual) machine to GitHub you will get a prompt to set up your configuration:
 
     git config --global user.email "you@example.com"
     git config --global user.name "Your Name"
     git config --global push.default matching
 
+Make a change.  Edit `README.md` to include your name and team name.
+
+    git add README.md
+    git commit -m "Added my name to the README file."
+    git push
+
 Verify that your change to the README shows up on GitHub.com.
 
 #### Creating a virtualenv (optional, but recommended)
 Before running or deploying this application, install `virtualenv`.  The step is optional but it helps manage your python dependencies.  If you installed a Virtual Machine dedicated to COMS 4156, so do not need to use virtualenv; however, if you are running natively, then we recommend it and so do [others](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/).  More information is [here](https://virtualenv.pypa.io/en/stable/installation/)
 
-    cd ~/coms4156_jumpstart/
     virtualenv env
     source env/bin/activate
 
