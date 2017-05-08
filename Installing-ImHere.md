@@ -1,16 +1,17 @@
 #### Setup GitHub.com Account (Everyone)
-Create a GitHub [account](https://github.com/), if you don't already have one.  You probably want to sign up for the [Student Developer Pack](https://education.github.com/pack) as well.
+Create a GitHub [account](https://github.com/), if you don't already have one.  
+> In the future, you may want to sign up for the [Student Developer Pack](https://education.github.com/pack), but you don't need it for this class.
 
-Create and install [SSH](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) keys.
+Create and install [SSH](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-linux) keys. (Needed for each machine.)
 
-Create and install [GPG keys](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
+Create and install [GPG keys.](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/) (New users only.)
 
 #### Fork coms4156_jumpstart Repository (Only the Devops person)
 Go to [coms4156_jumpstart](https://github.com/keirl/coms4156_jumpstart) and click the Fork button in the upper right hand side.
 
 Clone the repository to your local machine.
 
-    git clone git@github.com:keirl/coms4156_jumpstart.git
+    git clone git@github.com:*your_account*/coms4156_jumpstart.git
 
 #### Add collaborators to GitHub (Only the Devops person)
 

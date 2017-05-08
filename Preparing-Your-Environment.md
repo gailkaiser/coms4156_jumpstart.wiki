@@ -17,7 +17,7 @@ There are some side benefits as well, namely, you can destroy and rebuild the VM
 
     `sudo apt install virtualbox-guest-dkms`
 
-Additional Installation Material is [NIH](https://linus.nci.nih.gov/bdge/installUbuntu.html).
+Additional Installation Material is [here](https://linus.nci.nih.gov/bdge/installUbuntu.html).
 
 #### Install Local Files (Ubuntu Commands)
 Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/sdk/docs/#deb)
