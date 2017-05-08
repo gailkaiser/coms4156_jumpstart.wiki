@@ -1,7 +1,7 @@
 #### Travis Account (Devops person only)
 Go to [Travis CI](https://travis-ci.com/) and sign in with your GitHub.  Only one person on the team needs to do this.  This person must be the owner of the repository.
 
-    cp .travis.yaml.ci .travis.yaml
+    cp .travis.yml.ci .travis.yml
 
 Follow their prompts to turn on Travis for this repo (short for repository).  
 
