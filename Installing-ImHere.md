@@ -26,7 +26,7 @@ If you have never run the `git push` on this (virtual) machine to GitHub you wil
     git config --global user.name "Your Name"
     git config --global push.default matching
 
-Make a change.  Edit `README.md` to include your name and team name.
+Make a change.  Edit `README.md` to include your name and team name.  If you don't have a favorite text editor, run `nano README.md`, edit ctrl-x to quit.  Then go pick a favorite text editor, like vi, vim, gedit, sublime, etc. 
 
     git add README.md
     git commit -m "Added my name to the README file."
