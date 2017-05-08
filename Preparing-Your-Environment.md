@@ -30,3 +30,6 @@ Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/
     echo "deb https://packages.cloud.google.com/apt $CLOUD_SDK_REPO main" | sudo tee -a /etc/apt/sources.list.d/google-cloud-sdk.list
     curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
     sudo apt-get update && sudo apt-get install google-cloud-sdk
+
+#### Important note:
+If you host machine goes to sleep, it may corrupt the virtual machine's drive.  Always save File > Close > Save or power off the virtual machine before putting your computer to sleep.
