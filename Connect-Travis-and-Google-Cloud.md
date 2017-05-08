@@ -1,6 +1,6 @@
-You are going to follow the guides from [Travis CI](https://docs.travis-ci.com/user/deployment/google-app-engine/) and [Google Cloud](https://cloud.google.com/solutions/continuous-delivery-with-travis-ci).  Information on the Travis CI tool is available [here](https://blog.travis-ci.com/2013-01-14-new-client/). *Note: The approach of 
+You are going to follow the guides from [Travis CI](https://docs.travis-ci.com/user/deployment/google-app-engine/) and [Google Cloud](https://cloud.google.com/solutions/continuous-delivery-with-travis-ci).  Information on the Travis CI tool is available [here](https://blog.travis-ci.com/2013-01-14-new-client/).
 
-There are two items that are needed to get Travis to work with Google Cloud, an API key and a secret key.  Neither should go into your repo unencrypted.  
+You will you the two certificates from Travis to work with Google Cloud, an API key `api_key.py` and a secret key `client_secrets_oauth.json`.  Neither should go into your repo unencrypted.  
 
 Assuming you installed Ruby earlier, simply call `sudo gem install travis`
 
@@ -10,7 +10,7 @@ Login to Travis with your GitHub account.
 
 Tar your credentials into a single file:
 
-	tar -czf credentials.tar.gz cred.json api_key.py
+	tar -czf credentials.tar.gz cred.json api_key.py client_secrets_oauth.json
 
 Encrypt your credentials in your Git directory.  
 
