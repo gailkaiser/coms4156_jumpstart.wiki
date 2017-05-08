@@ -5,25 +5,31 @@ Create a Google Cloud account using your Columbia account at [https://cloud.goog
 #### Create a Google Cloud Project (Only one person)
 Create a new project, say COMS4156.  The name does not really matter.  They will give you a cute name from your project name, e.g. "astute-anagram-165723".
 
-#### Add other users to the Google Cloud Project (Optional, but recommended)
-The first step after setting up your project is make it available to everyone on the team.  Go to the Google Cloud Dashboard, [https://console.cloud.google.com/home/dashboard](https://console.cloud.google.com/home/dashboard), then "IAM & Admin" then ["IAM"](https://console.cloud.google.com/iam-admin/iam/project).  Click on "+Add" and add your other team members.  It is probably easiest to make everyone an owner.
+#### Add other users to the Google Cloud Project (Only Devops person)
+The first step after setting up your project is make it available to everyone on the team.  Go to the Google Cloud Dashboard, [https://console.cloud.google.com/home/dashboard](https://console.cloud.google.com/home/dashboard), then "IAM & Admin" then ["IAM"](https://console.cloud.google.com/iam-admin/iam/project).  Click on "+Add" and add your other team members.  For role, add them as "Project" > "Owner".
+
+#### Run the Google Cloud Tutorial (Everyone)
+Navigate to [https://cloud.google.com/appengine/](https://cloud.google.com/appengine/) and follow their "My First App Tutorial."  It will help you understand how app engine works.
+
+Additional information is here: [Google](https://cloud.google.com/appengine/docs/standard/python/getting-started/python-standard-env) and [QuickStart](https://cloud.google.com/appengine/docs/standard/python/quickstart).
 
 #### Setup Google Cloud SDK App Engine (Everyone)
-Navigate to [https://cloud.google.com/appengine/](https://cloud.google.com/appengine/) and then select "View my console."
-
-You may want to follow their "My First App Tutorial."  It will help you understand how app engine works.
-
-Follow the guidelines from [Google](https://cloud.google.com/appengine/docs/standard/python/getting-started/python-standard-env) and [QuickStart](https://cloud.google.com/appengine/docs/standard/python/quickstart).
+Setup the Google Cloud SDK on your virtual machine:
 
     gcloud init
 
-Google will have you sign into your Google account.  Use the one that you signed up for Google Cloud with.
+Google will have you sign into your Google account.  Use the one with which you signed up for Google Cloud.
+
+* Select your project.
+* `Do you want to configure Google Compute Engine (https://cloud.google.com/compute) settings (Y/n)` **Y**
+* `Which Google Compute Engine zone would you like to use as project default?` 16 (us-east1-c)
+* `Which Google Compute Engine region would you like to use as project default?` 6 (us-east1)
+
 
 We've setup the configuration files: `app.yaml` and `appengine_config.py`.  If you do more advanced functionality, you may need to change `app.yaml` and Google's docs are good at describing the various settings.  `appengine_config.py` just tells App Engine where to look for libraries.  Speaking of which...
 
-
 #### Configure ImHere for your Project (Only One Person)
-You will need to edit two files from the repo with the name of your project.  Change from `test-4156` to your project name (the funny one Google gave you.)
+You will need to edit two files from the repo with the name of your project.  Change from `test-4156` to your Google Cloud project name (the funny one Google gave you.)
     
     models/model.py
     config.py
@@ -37,10 +43,8 @@ You will need to download two certificates and a key from Google Cloud:
     cred.json
     api_key.py
 
-
-
 ##### Certificate 1: OAuth2 Certificate
-This guide details how to retrieve a client_secrets_oauth.json file which will inform Google to authorize sign-in through your account. The client_secrets_oauth.json file must be accessible in your application's repository, but it should be kept private.  Everyone can either create their own certificate or one person can do it can give them to everyone.  **Save to your local Git directory, but do not add to the repo.  This file is part of the default .gitignore, so just don't override the .gitignore.**
+This guide details how to retrieve a `client_secrets_oauth.json` file which will inform Google to authorize sign-in through your account. The `client_secrets_oauth.json` file must be accessible in your application's repository, but it should be kept private.  Everyone can either create their own certificate or one person can do it can give them to everyone.  **Save to your local Git directory, but do not add to the repo.  This file is part of the default .gitignore, so just don't override the .gitignore.**
 
 1. Navigate to [https://console.developers.google.com/](https://console.developers.google.com/). Sign-in with your Google account.
 2. After your project has been created, navigate to the 'Oauth consent screen'. Fill in the following fields and submit.
