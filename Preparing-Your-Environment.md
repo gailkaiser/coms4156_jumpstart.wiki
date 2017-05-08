@@ -22,7 +22,7 @@ Additional Installation Material is [here](https://linus.nci.nih.gov/bdge/instal
 #### Install Local Files (Ubuntu Commands)
 Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/sdk/docs/#deb)
 
-    sudo apt-get install git python-pip ruby ruby-dev curl
+    sudo apt-get install git python-pip ruby ruby-dev curl xclip
     sudo -H pip install --upgrade pip
     sudo -H pip install virtualenv
     # The following is to install Google SDK    

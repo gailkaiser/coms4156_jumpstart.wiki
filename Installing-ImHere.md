@@ -2,9 +2,9 @@
 Create a GitHub [account](https://github.com/), if you don't already have one.  
 > In the future, you may want to sign up for the [Student Developer Pack](https://education.github.com/pack), but you don't need it for this class.
 
-Create and install [SSH](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-linux) keys. (Needed for each machine.)
+Create and install SSH keys on your machine using this [guide.](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-linux) You will need to do this for you new Virtual Machine.
 
-Create and install [GPG keys.](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/) (New users only.)
+Install SSH keys on GitHub using this [guide.](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/#platform-linux)
 
 #### Fork coms4156_jumpstart Repository (Only the Devops person)
 Go to [coms4156_jumpstart](https://github.com/keirl/coms4156_jumpstart) and click the Fork button in the upper right hand side.
@@ -15,7 +15,7 @@ Clone the repository to your local machine.
 
 #### Add collaborators to GitHub (Only the Devops person)
 
-Add your teammates to your GitHub account.  Direction are available at [GitHub.com](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/).  In short, from the repo home page, go to "Settings", then "Collaborators" add their accounts.
+Add your teammates to your GitHub account.  Directions are available at [GitHub.com](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/).  In short, from the repo home page, go to "Settings", then "Collaborators" add their accounts.
 
 #### Verify GitHub is configured correctly (Everyone)
 Make a change.  Edit `README.md` to include your name and team name.
