@@ -36,7 +36,7 @@ You will need to edit two files from the repo with the name of your project.  Ch
 
 Add these to your repo, commit, and push to GitHub.  Everyone else should pull the changes.
 
-#### Download your Google Cloud Certificates
+#### Download your Google Cloud Certificates (Everyone)
 You will need to download two certificates and a key from Google Cloud:
     
     client_secrets_oauth.json
@@ -46,7 +46,7 @@ You will need to download two certificates and a key from Google Cloud:
 ##### Certificate 1: OAuth2 Certificate
 This guide details how to retrieve a `client_secrets_oauth.json` file which will inform Google to authorize sign-in through your account. The `client_secrets_oauth.json` file must be accessible in your application's repository, but it should be kept private.  Everyone can either create their own certificate or one person can do it can give them to everyone.  **Save to your local Git directory, but do not add to the repo.  This file is part of the default .gitignore, so just don't override the .gitignore.**
 
-1. Navigate to [https://console.developers.google.com/](https://console.developers.google.com/). Sign-in with your Google account.
+1. Navigate to [https://console.developers.google.com/](https://console.developers.google.com/) then choose "Credentials".
 2. After your project has been created, navigate to the 'Oauth consent screen'. Fill in the following fields and submit.
 
 - email address: "your account's email address"
@@ -56,7 +56,7 @@ This guide details how to retrieve a `client_secrets_oauth.json` file which will
 - privacy policy URL: "optional"
 - terms of service URL: "optional"
 
-3. Now navigate to 'Credentials'. Under 'create credentials', select 'OAuth client ID'.
+3. Now navigate to 'Credentials'. Under 'Create credentials', select 'OAuth client ID'.
 4. Select 'Web application' for application type. Fill in the following fields and create.
 
 - name: "name of your application"
@@ -65,18 +65,18 @@ This guide details how to retrieve a `client_secrets_oauth.json` file which will
 
 5. Click OK on the following OAuth client popup.
 6. Click on the name of the client ID that you just created to be redirected to the page you were just at.
-7. At the very top, click on 'Download JSON' to download a json file which contains your client's secrets. This needs to be renamed `client_secrets_oauth.json` (or ImHere.py edited to the new name).
+7. At the very top, click on 'Download JSON' to download a json file which contains your client's secrets. This needs to be renamed `client_secrets_oauth.json`.
 
 ##### Certificate 2: Service Key
-Turn on [“Google App Engine Admin API”](https://console.developers.google.com/apis/).  Click on `Enable API` then search for `Google App Engine Admin API`.
+Turn on [“Google App Engine Admin API”](https://console.developers.google.com/apis/).  Click on Dashboard and the "+Enable API."then search for `Google App Engine Admin API`.  Click on Enable at the top.
 
-Go to “Credentials”, click “Add Credential” and “Service account key”, finally click “JSON” to download the your Service Account JSON file.  Rename to `cred.json`. **Save to your local Git directory, but do not add to the repo.  This file is part of the default .gitignore, so just don't override the .gitignore.**
+Go to “Credentials”, click “Create Credentials” and “Service account key”, select "Google App Engine Service Key", finally click “JSON” to download the your Service Account JSON file.  Rename to `cred.json`. **Save to your local Git directory, but do not add to the repo.  This file is part of the default .gitignore, so just don't override the .gitignore.**
 
     export GOOGLE_APPLICATION_CREDENTIALS=cred.json
 
 ##### Certificate (sort of) 3: API Key
 
-Go to “Credentials”, click “Add Credential” and “API key” and copy to your clipboard.  Restrict the API key to an HTTP referrer `www.travis-ci.org`. (This keeps people from hijacking your website.) Rename `api_key.py.sample` to `api_key.py`.  Within `api_key.py`, change `'YOU-API-KEY'` to the API key from Google Cloud.  *Be sure to keep the quotes around the key*.  **Save to your local Git directory, but do not add to the repo.  This file is part of the default .gitignore, so just don't override the .gitignore.** 
+Go to “Credentials”, click “Create Credential” and “API key” and copy to your clipboard.  Click on "Restrict Key" and restrict the API key to an HTTP referrer `www.travis-ci.org`. (This keeps people from hijacking your website.) Rename `api_key.py.sample` in the repo to `api_key.py`.  Within `api_key.py`, change `'YOU-API-KEY'` to the API key from Google Cloud.  *Be sure to keep the quotes around the key*.  **Save to your local Git directory, but do not add to the repo.  This file is part of the default .gitignore, so just don't override the .gitignore.** 
 
 #### Deploy the Application
 You'll need to install the libraries again to put them in the right place for App Engine (`lib/`).  `env/lib` has these files plus many more.  This will only need to be run initially and then whenever a new module is added.
