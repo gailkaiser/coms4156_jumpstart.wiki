@@ -12,4 +12,5 @@ Welcome to the coms4156_jumpstart wiki!
 - [Test the Application](wiki/Test-the-Application)
 ### Next Steps
 - [Suggestions for App Improvements](wiki/Extending-ImHere)
+- [Suggestions to Improve Development Process](wiki/Devops-Improvements)
 - [Index of Useful Links](wiki/Useful-Links)
