@@ -79,9 +79,9 @@ You should also update the requirements.txt file, `pip freeze > requirements.txt
 #### Test the local environment
 Run the Flask application 
     
-    export FLASK_APP=run.py
-    flask run
+    export FLASK_APP=imhere/imhere.py
+    flask run --host=0.0.0.0 --port=4156
 
 Navigate to the local web site at [http://127.0.0.1:4156/](http://127.0.0.1:4156/)
 
-Congratulations! You have a webapp up and running.
+Congratulations! You have a webapp up and running, but it won't really work without Google Cloud. :(

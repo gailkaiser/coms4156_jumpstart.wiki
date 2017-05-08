@@ -1,10 +1,14 @@
-#### Setup Google Cloud Account (Only one per group)
+#### Setup Google Cloud Account (Everyone)
 Create a Google Cloud account using your Columbia account at [https://cloud.google.com/](https://cloud.google.com/)
 > Author's note: Easier to get academic credits, etc. if linked to you columbia.edu account.
 
+#### Create a Google Cloud Project (Only one person)
 Create a new project, say COMS4156.  The name does not really matter.  They will give you a cute name from your project name, e.g. "astute-anagram-165723".
 
-#### Setup Google Cloud App Engine
+#### Add other users to the Google Cloud Project (Optional, but recommended)
+The first step after setting up your project is make it available to everyone on the team.  Go to the Google Cloud Dashboard, [https://console.cloud.google.com/home/dashboard](https://console.cloud.google.com/home/dashboard), then "IAM & Admin" then ["IAM"](https://console.cloud.google.com/iam-admin/iam/project).  Click on "+Add" and add your other team members.  It is probably easiest to make everyone an owner.
+
+#### Setup Google Cloud SDK App Engine (Everyone)
 Navigate to [https://cloud.google.com/appengine/](https://cloud.google.com/appengine/) and then select "View my console."
 
 You may want to follow their "My First App Tutorial."  It will help you understand how app engine works.
@@ -17,14 +21,20 @@ Google will have you sign into your Google account.  Use the one that you signed
 
 We've setup the configuration files: `app.yaml` and `appengine_config.py`.  If you do more advanced functionality, you may need to change `app.yaml` and Google's docs are good at describing the various settings.  `appengine_config.py` just tells App Engine where to look for libraries.  Speaking of which...
 
-#### Add other users to the project (Optional)
-**TODO**
 
-#### Configure ImHere for your project
-models/model.py
-config.py
+#### Configure ImHere for your Project
+You will need to edit two files from the repo with the name of your project.  Change from `test-4156` to your project name (the funny one Google gave you.)
+    
+    models/model.py
+    config.py
 
-#### Download your certificates
+#### Download your Google Cloud Certificates
+You will need to download two certificates and a key from Google Cloud:
+    
+    api_key.py
+    cred.json
+    client\_secrets_oauth.json
+
 **Move Oauth Here?**
 **Download cred.json**
 
