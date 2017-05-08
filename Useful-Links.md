@@ -9,5 +9,5 @@
 - [Learning Flask](https://www.tutorialspoint.com/flask/)
 - [Quickstart for Python App Engine Standard Environment](https://cloud.google.com/appengine/docs/standard/python/quickstart)
 - [Connecting and Using the Google Datastore](https://cloud.google.com/datastore/docs/)
-- [Datastore Python Example](https://cloud.google.com/python/getting-started/using-cloud-datastore)
+- [Using Datastore with Flask Example](https://cloud.google.com/python/getting-started/using-cloud-datastore)
 - [Authorizing your Application to use Google's APIs](https://github.com/keirl/coms4156_jumpstart/wiki/Google-Oauth2)
