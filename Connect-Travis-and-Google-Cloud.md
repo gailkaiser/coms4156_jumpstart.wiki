@@ -1,6 +1,6 @@
 You are going to follow the guides from [Travis CI](https://docs.travis-ci.com/user/deployment/google-app-engine/) and [Google Cloud](https://cloud.google.com/solutions/continuous-delivery-with-travis-ci).  Information on the Travis CI tool is available [here](https://blog.travis-ci.com/2013-01-14-new-client/).
 
-You will you the two certificates from Travis to work with Google Cloud, an API key `api_key.py` and a secret key `client_secrets_oauth.json`.  Neither should go into your repo unencrypted.  
+You will use the two certificates from Travis to work with Google Cloud, an API key `api_key.py` and a secret key `client_secrets_oauth.json`.  Neither should go into your repo unencrypted.  
 
 Assuming you installed Ruby earlier, simply call `sudo gem install travis`
 
