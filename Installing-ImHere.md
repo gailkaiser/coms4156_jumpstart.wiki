@@ -1,0 +1,106 @@
+#### Setup GitHub.com Account (Everyone)
+Create a GitHub [account](https://github.com/), if you don't already have one.  You probably want to sign up for the [Student Developer Pack](https://education.github.com/pack) as well.
+
+Create and install [SSH](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) keys.
+
+Create and install [GPG keys](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
+
+#### Fork coms4156_jumpstart Repository (Only the Devops person)
+Go to [coms4156_jumpstart](https://github.com/keirl/coms4156_jumpstart) and click the Fork button in the upper right hand side.
+
+Clone the repository to your local machine.
+
+    git clone git@github.com:keirl/coms4156_jumpstart.git
+
+#### Add collaborators to GitHub (Only the Devops person)
+
+Add your teammates to your GitHub account.  Direction are available at [GitHub.com](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/).  In short, from the repo home page, go to "Settings", then "Collaborators" add their accounts.
+
+#### Verify GitHub is configured correctly (Everyone)
+Make a change.  Edit `README.md` to include your name and team name.
+
+    git add README.md
+    git commit -m "Added my name to the README file."
+    git push
+
+If you have never run the `git push` on this (virtual) machine to GitHub you will get a prompt to set up your configuration:
+
+    git config --global user.email "you@example.com"
+    git config --global user.name "Your Name"
+    git config --global push.default matching
+
+Verify that your change to the README shows up on GitHub.com.
+
+#### Creating a virtualenv (optional, but recommended)
+Before running or deploying this application, install `virtualenv`.  The step is optional but it helps manage your python dependencies.  If you installed a Virtual Machine dedicated to COMS 4156, so do not need to use virtualenv; however, if you are running natively, then we recommend it and so do [others](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/).  More information is [here](https://virtualenv.pypa.io/en/stable/installation/)
+
+    cd ~/coms4156_jumpstart/
+    virtualenv env
+    source env/bin/activate
+
+> You might be thinking why should I use virtualenv?  Then you did not read the links above.  In short, virtualenv isolates the libraries used in this project from other projects.  This ensures that external package changes do not impact your development or project because you are only using a specific version (defined in `requirements.txt`).  If you have more than one project ongoing, it makes it so that changes to one do not break others.  Why should you do it for this project on a fresh VM dedicated to one project?  That is less compelling, but it is something that everyone working in Python, so we'll just say professional development.
+
+If everything worked you will see `(env)` before your command prompt, e.g. 
+
+    (env) user@vm4156:~/coms4156_jumpstart
+
+Everytime you want to work on your Flask application, you will need to run `source env/bin/activate`.  When you done working on the app you run `deactivate`.
+
+#### Python Dependencies
+Before running or deploying this application, install the dependencies using [pip](http://pip.readthedocs.io/en/stable/):
+ 
+    pip install -r requirements.txt
+
+Check that Flask is listed
+    
+    pip list
+
+    apiclient (1.0.3)
+    appdirs (1.4.3)
+    cachetools (2.0.0)
+    click (6.7)
+    dill (0.2.6)
+    enum34 (1.1.6)
+    Flask (0.12.1)
+    future (0.16.0)
+    futures (3.1.1)
+    gapic-google-cloud-datastore-v1 (0.15.3)
+    google-auth (1.0.0)
+    google-auth-httplib2 (0.0.2)
+    google-cloud-core (0.24.1)
+    google-cloud-datastore (1.0.0)
+    google-gax (0.15.11)
+    googleapis-common-protos (1.5.2)
+    grpcio (1.3.0)
+    httplib2 (0.10.3)
+    itsdangerous (0.24)
+    Jinja2 (2.9.6)
+    MarkupSafe (1.0)
+    oauth2client (3.0.0)
+    packaging (16.8)
+    pip (9.0.1)
+    ply (3.8)
+    proto-google-cloud-datastore-v1 (0.90.4)
+    protobuf (3.3.0)
+    pyasn1 (0.2.3)
+    pyasn1-modules (0.0.8)
+    pyparsing (2.2.0)
+    requests (2.13.0)
+    rsa (3.4.2)
+    setuptools (35.0.2)
+    six (1.10.0)
+    urllib3 (1.21.1)
+    Werkzeug (0.12.1)
+    wheel (0.29.0)
+
+You should also update the requirements.txt file, `pip freeze > requirements.txt`.  One of the key benefits of using virtualenv is that only the libraries being used in the project 
+
+#### Test the local environment
+Run the Flask application 
+    
+    export FLASK_APP=imhere/imhere.py
+    flask run --host=0.0.0.0 --port=4156
+
+Navigate to the local web site at [http://127.0.0.1:4156/](http://127.0.0.1:4156/)
+
+Congratulations! You have a webapp up and running, but it won't really work without Google Cloud. :(

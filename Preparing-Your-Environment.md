@@ -1,0 +1,29 @@
+Install Git, Google Cloud SDK, Python 2.7, Pip, Ruby, Ruby libraries, Virtualenv (optional), Curl
+
+#### Install virtual machine (Optional)
+We recommend installing Linux (Ubuntu) and using it for local development.  The principal motivation is to ensure library and application compatibility with your continuous integration and deployment (Travis and Google App Engine) chain.  Travis runs Ubuntu 14.04.  If you have to do something special in your environment, then you will need to do it on deployment.  We especially recommend this if your team has a mixture of Macs and Windows or just Windows machines.  Diligent use of `virtualenv` can overcome library issues on Macs and Linux machines.
+
+There are some side benefits as well, namely, you can destroy and rebuild the VM without affecting the rest of your computer.  One of the authors has still not removed all unnecessary libraries and tools.
+
+1. Download and install VirtualBox, [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads).
+2. Download the desktop version of [Ubuntu 16.04](http://releases.ubuntu.com/16.04/).  Alternatively, you can choose Xubuntu, which has a different lighter-weight interface, from [Xubuntu](https://xubuntu.org/getxubuntu/).  Xubuntu is full compatible with Ubuntu 16.04.
+3. Run VirtualBox and create a New Machine.  Give the machine a name (e.g. 4156), select Linux.  Select how much memory (generally half your machines memory is a good choice) and create a virtual disk image (recommend dynamically allocated with 20 GB maximum). Eventually, you will be asked for a .iso and point it to the Ubuntu image you just downloaded.
+4. Setup your VirtualBox (Number of CPUs, video memory, acceleration).  I just choose the things that seem the best and let it complain if the settings are bad.
+5. Once you are in Ubuntu, you want to update it, `sudo apt update && sudo apt upgrade`.
+6. Install VirtualBox additions and turn on Shared Clipboard (`Devices > Shared Clipboard > Bidirectional`).  Verify you copy and paste from the host to the virtual machine.  You'll need to reboot to get additions to run correctly.
+
+    sudo apt install virtualbox-guest-dkms
+
+Another guide at [NIH](https://linus.nci.nih.gov/bdge/installUbuntu.html)
+
+#### Install Local Files (Ubuntu Commands)
+Install Git, Pip, Virtualenv, Ruby, [Google Cloud SDK](https://cloud.google.com/sdk/docs/#deb)
+
+    sudo apt-get install git python-pip ruby ruby-dev curl
+    sudo -H pip install --upgrade pip
+    sudo -H pip install virtualenv
+    # The following is to install Google SDK    
+    export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
+    echo "deb https://packages.cloud.google.com/apt $CLOUD_SDK_REPO main" | sudo tee -a /etc/apt/sources.list.d/google-cloud-sdk.list
+    curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+    sudo apt-get update && sudo apt-get install google-cloud-sdk
