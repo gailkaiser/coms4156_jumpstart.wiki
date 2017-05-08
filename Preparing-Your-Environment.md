@@ -15,7 +15,7 @@ There are some side benefits as well, namely, you can destroy and rebuild the VM
 7. Once you are in Ubuntu, you want to update it, `sudo apt update && sudo apt upgrade`.
 8. Install VirtualBox additions and turn on Shared Clipboard (`Devices > Shared Clipboard > Bidirectional`).  Verify you copy and paste from the host to the virtual machine.  You'll need to reboot the VM to get additions to run correctly (you may need to reboot the host as well.)  In a terminal ctrl-shift-c and ctrl-shift-v are copy and paste.
 
-    sudo apt install virtualbox-guest-dkms
+    `sudo apt install virtualbox-guest-dkms`
 
 Additional Installation Material is [NIH](https://linus.nci.nih.gov/bdge/installUbuntu.html).
 
