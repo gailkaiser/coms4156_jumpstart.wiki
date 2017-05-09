@@ -1,44 +1,44 @@
 #### Setup GitHub.com Account (Everyone)
-Create a GitHub [account](https://github.com/), if you don't already have one.  You probably want to sign up for the [Student Developer Pack](https://education.github.com/pack) as well.
+Create a GitHub [account](https://github.com/), if you don't already have one.  
+> In the future, you may want to sign up for the [Student Developer Pack](https://education.github.com/pack), but you don't need it for this class.
 
-Create and install [SSH](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) keys.
+Create and install SSH keys on your machine using this [guide.](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-linux) You will need to do this for you new Virtual Machine.
 
-Create and install [GPG keys](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
+Install SSH keys on GitHub using this [guide.](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/#platform-linux)
 
 #### Fork coms4156_jumpstart Repository (Only the Devops person)
-Go to [coms4156_jumpstart](https://github.com/keirl/coms4156_jumpstart) and click the Fork button in the upper right hand side.
-
-Clone the repository to your local machine.
-
-    git clone git@github.com:keirl/coms4156_jumpstart.git
+Go to [coms4156_jumpstart](https://github.com/gailkaiser/coms4156_jumpstart) and click the Fork button in the upper right hand side.
 
 #### Add collaborators to GitHub (Only the Devops person)
+Add your teammates to your GitHub account.  Directions are available at [GitHub.com](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/).  In short, from the repo home page, go to "Settings", then "Collaborators" add their accounts.
 
-Add your teammates to your GitHub account.  Direction are available at [GitHub.com](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/).  In short, from the repo home page, go to "Settings", then "Collaborators" add their accounts.
+#### Clone coms4156_jumpstart Repository (Everyone)
+
+Clone the repository to your local machine, using the proper account.
+
+    git clone git@github.com:*your_account*/coms4156_jumpstart.git
+    cd coms4156_jumpstart
 
 #### Verify GitHub is configured correctly (Everyone)
-Make a change.  Edit `README.md` to include your name and team name.
-
-    git add README.md
-    git commit -m "Added my name to the README file."
-    git push
-
 If you have never run the `git push` on this (virtual) machine to GitHub you will get a prompt to set up your configuration:
 
     git config --global user.email "you@example.com"
     git config --global user.name "Your Name"
     git config --global push.default matching
 
+Make a change.  Edit `README.md` to include your name and team name.  If you don't have a favorite text editor, run `nano README.md`, edit ctrl-x to quit.  Then go pick a favorite text editor, like vi, vim, gedit, sublime, etc. and learn how to use it. 
+
+    git add README.md
+    git commit -m "Added my name to the README file."
+    git push
+
 Verify that your change to the README shows up on GitHub.com.
 
-#### Creating a virtualenv (optional, but recommended)
-Before running or deploying this application, install `virtualenv`.  The step is optional but it helps manage your python dependencies.  If you installed a Virtual Machine dedicated to COMS 4156, so do not need to use virtualenv; however, if you are running natively, then we recommend it and so do [others](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/).  More information is [here](https://virtualenv.pypa.io/en/stable/installation/)
+#### Creating a virtualenv
+Before running or deploying this application, install `virtualenv`.  The step is optional but it helps manage your python dependencies.  More information is [here](https://virtualenv.pypa.io/en/stable/installation/)
 
-    cd ~/coms4156_jumpstart/
     virtualenv env
     source env/bin/activate
-
-> You might be thinking why should I use virtualenv?  Then you did not read the links above.  In short, virtualenv isolates the libraries used in this project from other projects.  This ensures that external package changes do not impact your development or project because you are only using a specific version (defined in `requirements.txt`).  If you have more than one project ongoing, it makes it so that changes to one do not break others.  Why should you do it for this project on a fresh VM dedicated to one project?  That is less compelling, but it is something that everyone working in Python, so we'll just say professional development.
 
 If everything worked you will see `(env)` before your command prompt, e.g. 
 
@@ -93,7 +93,7 @@ Check that Flask is listed
     Werkzeug (0.12.1)
     wheel (0.29.0)
 
-You should also update the requirements.txt file, `pip freeze > requirements.txt`.  One of the key benefits of using virtualenv is that only the libraries being used in the project 
+`requirements.txt` holds a list of all Python dependencies.  If later you add additional python packages, you need update the file.  The shorthand for doing this is `pip freeze > requirements.txt`.  Both Google Cloud and Travis CI use `requirements.txt`.
 
 #### Test the local environment
 Run the Flask application 
@@ -101,6 +101,8 @@ Run the Flask application
     export FLASK_APP=imhere/imhere.py
     flask run --host=0.0.0.0 --port=4156
 
-Navigate to the local web site at [http://127.0.0.1:4156/](http://127.0.0.1:4156/)
+Navigate to the local web site at [http://127.0.0.1:4156/](http://127.0.0.1:4156/) in you virtual machine.  (Click on the mouse icon and then select web browser.)
+
+We created a script to run the above two lines, `./flask_start.sh`.
 
 Congratulations! You have a webapp up and running, but it won't really work without Google Cloud. :(
