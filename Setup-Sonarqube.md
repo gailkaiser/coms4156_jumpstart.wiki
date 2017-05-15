@@ -4,5 +4,5 @@ In your `travis.yml` file uncomment the `addons` section to enable sonarqube. Be
 
 In your `sonar-project.properties` file update the `sonar.projectKey` with a key of your choice and the `sonar.projectName`.
 
-Whenever a build is performed on Travis, sonarqube will run. You can see the results by logging in to [sonarqube.com] with your GitHub account and finding your project.  
+Whenever a build is performed on Travis, sonarqube will run. You can see the results by logging in to [sonarqube.com](https://sonarqube.com) with your GitHub account and finding your project.  
 
