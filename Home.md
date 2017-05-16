@@ -8,7 +8,7 @@ Welcome to the coms4156_jumpstart wiki!
 ### Configure Cloud Services
 - [Setup Google Cloud](wiki/Setup-Google-Cloud)
 - [Setup Travis](wiki/Setup-Travis)
-- [Setup Sonarqube](wiki/Setup-Sonarqube)
+- [Setup Sonarqube](wiki/Setup-Sonarqube) # skip this for now
 - [Connect Travis and Google Cloud](wiki/Connect-Travis-and-Google-Cloud)
 - [Test the Application](wiki/Test-the-Application)
 ### Next Steps
