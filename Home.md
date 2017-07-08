@@ -1,12 +1,10 @@
 Welcome to the coms4156_jumpstart wiki!
 
 ### ImHere
-- [Original](wiki/About-ImHere)
-- [Wireframes](wiki/Wireframes)
-- [Design](wiki/2017-06-15-Assignment)
-- [Class Diagrams](wiki/Class-diagrams)
-- [OO Design Considerations](wiki/OO-Design-Considerations)
-- [Revised](wiki/Final-Report)
+- [Original Application Overview](wiki/About-ImHere)
+- [Revised Wireframes](wiki/Wireframes)
+- [Revised Design](wiki/2017-06-15-Assignment)
+- [Revised Documentation and Post-Mortem](wiki/Final-Report)
 ### Installing ImHere
 - [Preparing your environment](wiki/Preparing-Your-Environment)
 - [Installing ImHere](wiki/Installing-ImHere)
